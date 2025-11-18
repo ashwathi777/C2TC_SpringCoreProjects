@@ -1,0 +1,7 @@
+.metadata/
+dependencyinjection.zip ioc.zip springannotations.zip springbasics.zip springiocdi.zip
+bin/
+*.log
+.classpath
+.project
+settings/
